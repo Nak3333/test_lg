@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>🎂 Happy Birthday 🎉</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+        background: url(" ") no-repeat center center fixed;
+        background-size: cover;
+        font-family: "Segoe UI", sans-serif;
+        background-color: pink;
+      }
+
+      .message {
+        position: absolute;
+        top: 10%;
+        width: 100%;
+        text-align: center;
+        color: #fff;
+        font-size: 7vw;
+        text-shadow: 0 0 10px #ff00c8, 0 0 20px #ff00c8;
+        animation: glow 2s infinite alternate;
+        padding: 0 10px;
+      }
+
+      .flower-center {
+        position: absolute;
+        top: 55%;
+        left: 50%;
+        width: 70vw;
+        max-width: 500px;
+        height: auto;
+        transform: translate(-50%, -50%);
+        animation: bloom 4s ease-in-out infinite;
+      }
+
+      .floating-flower {
+        position: absolute;
+        width: 10vw;
+        max-width: 60px;
+        height: auto;
+        animation: floatUp 10s linear infinite;
+        pointer-events: none;
+      }
+      .btn{
+        position: absolute;
+        top: 85%;
+        left: 47%;
+        padding: 10px 30px;
+        border-radius: 10px;
+        background-color:#ff00c8;
+        color: white;
+
+      }
+      
+      @keyframes glow {
+        from {
+          text-shadow: 0 0 10px #ff00c8;
+        }
+        to {
+          text-shadow: 0 0 20px #fff, 0 0 30px #ff00c8;
+        }
+      }
+
+      @keyframes fadeIn {
+        0% {
+          opacity: 0;
+          transform: translateY(-10px);
+        }
+        100% {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes bloom {
+        0%,
+        100% {
+          transform: translate(-50%, -50%) scale(1);
+        }
+        50% {
+          transform: translate(-50%, -50%) scale(1.15);
+        }
+      }
+
+      @keyframes floatUp {
+        0% {
+          bottom: -80px;
+          opacity: 0;
+          transform: translateY(0) rotate(0deg);
+        }
+        50% {
+          opacity: 1;
+        }
+        100% {
+          bottom: 110%;
+          opacity: 0;
+          transform: translateY(-100vh) rotate(360deg);
+        }
+      }
+
+      @media (min-width: 768px) {
+        .message {
+          font-size: 3em;
+
+        }
+
+        .wish {
+          font-size: 1.5em;
+        }
+
+        .flower-center {
+          width: 280px;
+          
+        }
+        .floating-flower {
+          width: 60px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="message">Happy Birthday,<br><br><span>My Love🎁🎉</span></div>
+  
+    <!-- Center Blooming Flower -->
+    <img class="flower-center" src="images.png" alt="Daisy Flower" />
+   
+    <a href="HB.html" class="btn">Next →</a>
+    <!-- Floating Daisies -->
+    <script>
+      for (let i = 0; i < 25; i++) {
+        const flower = document.createElement("img");
+        flower.src = "daisy.jpg"; // Replace with your actual flower image
+        flower.className = "floating-flower";
+        flower.style.left = Math.random() * 100 + "vw";
+        flower.style.animationDelay = Math.random() * 5 + "s";
+        flower.style.transform += ` scale(${Math.random() * 0.4 + 0.3})`;
+        document.body.appendChild(flower);
+      }
+    </script>
+  </body>
+</html>

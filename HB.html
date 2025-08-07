@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>happy birthday to you</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="envelope-wrapper">
+        <div class="envelope">
+          <div class="letter">
+            <div class="text">
+              <strong>Nak</strong>
+              <p class="text-b">
+                ថ្ងៃនេះគឺជាថ្ងៃពិសេសបំផុតមួយ
+                ដោយសារតែនេះជាថ្ងៃដែលអ្នកបានកើតមកនៅលើពិភពលោក
+                ហើយបន្ទាប់មកក៏បានដើរចូលក្នុងបេះដូងខ្ញុំផងដែល។ ខ្ញុំសូមអោយអ្នកមាន
+                សុភមង្គលក្នុងស្នេហា
+                និងសុភមង្គលក្នុងអ្វីៗទាំងអស់ដែលអ្នកបានជ្រើសរើស។
+                ស្នេហារបស់ខ្ញុំចំពោះអ្នកមិនចេះអស់ពេលនោះទេ💖
+                សង្ឃឹមថាខ្ញុំអាចបន្តនៅក្បែរអ្នក
+                ដើម្បីជាផ្នែកមួយនៃភាពសប្បាយនៃថ្ងៃខួបកំណើតរាល់ឆ្នាំរបស់អ្នក។
+                សូមជូនពរថ្ងៃខួបកំណើតល្អៗ មនុស្សដ៏ពិសេសបំផុតក្នុងជីវិតខ្ញុំ
+                🎉🎁💕
+              </p>
+            </div>
+          </div>
+        </div>
+        <h1>FOR YOU❤</h1>
+        <div class="heart"></div>
+        <img class="floating-flower" src="./image.png" alt="">
+      </div>
+    </div>
+    <script>
+      const envelope = document.querySelector(".envelope-wrapper");
+      envelope.addEventListener("click", () => {
+        envelope.classList.toggle("flap");
+      });
+    </script>
+  </body>
+</html>
